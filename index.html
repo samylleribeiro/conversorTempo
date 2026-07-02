@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button>
+ 
+  <h1>Conversor de Tempo ⏱️</h1>
+    
+<div class="container-campos">
+  <div>
+    <label for="select-conversao">Escolha a conversão 🔄:</label>
+    <select id="select-conversao" onchange="atualizarInterface()">
+        <option value="seg-min">Segundos (s) para Minutos (min)</option>
+        <option value="seg-h">Segundos (s) para Horas (h)</option>
+        <option value="min-seg">Minutos (min) para Segundos (s)</option>
+        <option value="min-h">Minutos (min) para Horas (h)</option>
+        <option value="h-seg">Horas (h) para Segundos (s)</option>
+        <option value="h-min">Horas (h) para Minutos (min)</option>
+    </select>
+  </div>
+
+  <div>
+    <label id="label-valor" for="valor-converter">Segundos (s) para Minutos (min) 🕒:</label>
+    <input type="number" id="valor-converter" placeholder="Converter quantos s?">
+  </div>
+</div>
+
+<button onclick="converter()">Converter ⏱️</button>
+
+<div class="container-resultado">
+  <h2 id="resultado"></h2>
+</div>
+
+<button class="btn-limpar" onclick="limpar()">Limpar</button>
+ 
+<script src="script.js"></script>
+
+</body>
+</html>
